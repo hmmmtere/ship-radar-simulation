@@ -1,0 +1,6 @@
+{
+  "name": "Ship Radar Digital System Simulator",
+  "description": "Interactive Finite State Machine (FSM), digital logic, and ARPA maritime radar simulator for Digital Systems Engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
